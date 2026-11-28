@@ -363,7 +363,7 @@ h2{font-size:clamp(34px,5vw,60px);margin-bottom:14px}
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/logo.svg" alt=""><span>Демин трансфер</span></a>
     <p>Трансферы Геленджик – Краснодар<br>Геленджик, ул. Кирова, 60Б · <a href="tel:+79384848200">+7 938 484-82-00</a></p>
-    <p>Демо-версия сайта для «Демин трансфер».<br>Цены – из вашей карточки на Яндекс Картах.</p>
+    <p>Пример сайта для «Демин трансфер».<br>Цены – из вашей карточки на Яндекс Картах.</p>
     <a class="maker" href="https://www.facebook.com/profile.php?id=61596700586467" target="_blank" rel="noopener" title="Мастер в Facebook">
       <img src="assets/master-m.webp" alt="" width="40" height="40" loading="lazy"><span>Сделано в <b>«Мастер»</b></span>
     </a>
@@ -462,7 +462,7 @@ form.addEventListener("submit", e => {
   e.preventDefault();
   quote();
   const done = document.getElementById("done");
-  done.textContent = `Бронь принята: ${document.getElementById("quoteRoute").textContent}, ${form.time.value}, ${document.getElementById("quoteSum").textContent}. Подтверждение придёт сообщением. (Это демо – бронь никуда не ушла.)`;
+  done.textContent = `Бронь принята: ${document.getElementById("quoteRoute").textContent}, ${form.time.value}, ${document.getElementById("quoteSum").textContent}. Подтверждение придёт сообщением. (Это пример сайта студии «Мастер» – бронь не отправляется.)`;
   done.classList.add("show");
   document.getElementById("quoteCar").innerHTML = car("love");
 });
