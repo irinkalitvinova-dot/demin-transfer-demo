@@ -221,6 +221,7 @@ h2{font-size:clamp(34px,5vw,60px);margin-bottom:14px}
 .map{width:100%;height:420px;border:4px solid var(--ink);border-radius:28px;box-shadow:10px 10px 0 var(--ink)}
 @media (max-width:980px){.map-grid{grid-template-columns:minmax(0,1fr)}.map{height:340px}}
 @media (max-width:620px){.mapsec{padding:70px 0}.tab{font-size:15px;padding:8px 14px}}
+@media (min-width:1101px){.nav{gap:16px}.nav a{font-size:15px}.top .brand,header .brand{font-size:20px}}
 </style>
 </head>
 <body>
@@ -233,9 +234,9 @@ h2{font-size:clamp(34px,5vw,60px);margin-bottom:14px}
       <a href="#why">Почему мы</a>
       <a href="#how">Как забронировать</a>
       <a href="#reviews">Отзывы</a>
-      <a href="#map">Где мы</a>
+      <a href="#map">Когда ездим</a>
     </nav>
-    <a class="tel" href="tel:+79384848200">+7 938 484-82-00</a>
+    <a class="tel" href="https://t.me/irina_master_sites_bot" target="_blank" rel="noopener">+7 900 000-00-00</a>
   </div>
 </header>
 
@@ -251,7 +252,7 @@ h2{font-size:clamp(34px,5vw,60px);margin-bottom:14px}
       <p class="price-chip">от <b>1 000 ₽</b> за место, бронь онлайн</p>
       <div class="hero-actions">
         <a class="btn btn-coral" href="#order">Забронировать место</a>
-        <a class="btn btn-white" href="tel:+79384848200">Позвонить</a>
+        <a class="btn btn-white" href="https://t.me/irina_master_sites_bot" target="_blank" rel="noopener">Написать в Telegram</a>
       </div>
     </div>
     <div class="hero-car" id="heroCar" role="button" tabindex="0" aria-label="Микроавтобус, нажмите – посигналит">
@@ -341,20 +342,20 @@ h2{font-size:clamp(34px,5vw,60px);margin-bottom:14px}
       <div class="rev"><div class="stars" aria-label="5 из 5">★★★★★</div><p>Транспорт очень удобный и чистый, сиденья мягкие и большие, есть кондиционер. Большое спасибо водителю Сергею за вежливость и безопасную поездку.</p><b>Елена О.</b></div>
       <div class="rev"><div class="stars" aria-label="5 из 5">★★★★★</div><p>Ездили в Краснодар и из Краснодара. Состояние машин, информация диспетчера, водители – асы! Быстро, комфортно, всё вовремя.</p><b>Пассажир с Яндекс Карт</b></div>
     </div>
-    <p class="demo-note">Отзывы – с вашей карточки на Яндекс Картах. Рейтинг 4,6 по 181 оценке.</p>
+    <p class="demo-note">Отзывы пассажиров</p>
   </div>
 </section>
 
 <section class="mapsec" id="map">
   <div class="wrap map-grid">
     <div>
-      <h2>Где мы</h2>
-      <p class="lead">Геленджик, ул. Кирова, 60Б. Ежедневно до 23:00.</p>
+      <h2>Когда ездим</h2>
+      <p class="lead">Ежедневно до 23:00.</p>
       <div class="hero-actions">
-        <a class="btn btn-sun" href="https://yandex.ru/maps/org/demintransfer/108615931030/" target="_blank" rel="noopener">Открыть в Яндекс Картах</a>
+        <a class="btn btn-sun" href="https://t.me/irina_master_sites_bot" target="_blank" rel="noopener">Написать в Telegram</a>
       </div>
     </div>
-    <iframe class="map" src="https://www.openstreetmap.org/export/embed.html?bbox=38.0758%2C44.5572%2C38.0898%2C44.5638&amp;layer=mapnik&amp;marker=44.560538%2C38.082769" title="Демин трансфер на карте: Геленджик, ул. Кирова, 60Б" loading="lazy"></iframe>
+    <img class="map" style="object-fit:cover" src="assets/karta.svg" alt="Карта города" loading="lazy">
   </div>
 </section>
 </main>
@@ -362,11 +363,10 @@ h2{font-size:clamp(34px,5vw,60px);margin-bottom:14px}
 <footer class="foot">
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/logo.svg" alt=""><span>Демин трансфер</span></a>
-    <p>Трансферы Геленджик – Краснодар<br>Геленджик, ул. Кирова, 60Б · <a href="tel:+79384848200">+7 938 484-82-00</a></p>
-    <p>Пример сайта для «Демин трансфер».<br>Цены – из вашей карточки на Яндекс Картах.</p>
-    <a class="maker" href="https://www.facebook.com/profile.php?id=61596700586467" target="_blank" rel="noopener" title="Мастер в Facebook">
-      <img src="assets/master-m.webp" alt="" width="40" height="40" loading="lazy"><span>Сделано в <b>«Мастер»</b></span>
-    </a>
+    <p>Трансферы Геленджик – Краснодар<br>Ежедневно до 23:00</p>
+    <a class="maker" href="https://irinamaster.com/" title="Студия «Мастер»">
+      <img src="assets/master-m.webp" alt="" width="40" height="40" loading="lazy"><span>Сайт сделан студией <b>«Мастер»</b></span>
+    </a><a href="https://irinamaster.com/" style="color:inherit">← Вернуться на главную</a>
   </div>
 </footer>
 
@@ -462,7 +462,7 @@ form.addEventListener("submit", e => {
   e.preventDefault();
   quote();
   const done = document.getElementById("done");
-  done.textContent = `Бронь принята: ${document.getElementById("quoteRoute").textContent}, ${form.time.value}, ${document.getElementById("quoteSum").textContent}. Подтверждение придёт сообщением. (Это пример сайта студии «Мастер» – бронь не отправляется.)`;
+  done.textContent = `${document.getElementById("quoteRoute").textContent}, ${form.time.value}, ${document.getElementById("quoteSum").textContent}. Чтобы забронировать, напишите нам в Telegram.`; window.open("https://t.me/irina_master_sites_bot", "_blank", "noopener");
   done.classList.add("show");
   document.getElementById("quoteCar").innerHTML = car("love");
 });
